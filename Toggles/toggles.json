@@ -2,185 +2,162 @@
   {
     "id": "toggle-standard",
     "name": "Standard Toggle",
-    "description": "The classic, clean digital toggle switch with a smooth sliding pill indicator.",
+    "description": "Liquid glass transition with elastic click scaling physics.",
     "html": "<label class=\"classic-flat\"><input type=\"checkbox\"><span class=\"slider\"></span></label>",
-    "css": ".classic-flat { position: relative; display: inline-block; width: 46px; height: 26px; } .classic-flat input { opacity: 0; width: 0; height: 0; } .classic-flat .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #e5e7eb; border-radius: 26px; transition: background-color 0.25s ease; } .classic-flat .slider:before { position: absolute; content: ''; height: 20px; width: 20px; left: 3px; bottom: 3px; background-color: #ffffff; border-radius: 50%; transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 1px 3px rgba(0,0,0,0.15); } .classic-flat input:checked + .slider { background-color: #10b981; } .classic-flat input:checked + .slider:before { transform: translateX(20px); }",
-    "js": ""
+    "css": ".classic-flat { position: relative; display: inline-block; width: 50px; height: 28px; } .classic-flat input { opacity: 0; width: 0; height: 0; } .classic-flat .slider { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #f1f5f9; border: 1.5px solid #cbd5e1; border-radius: 28px; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); } .classic-flat .slider:before { position: absolute; content: ''; height: 20px; width: 20px; left: 3px; bottom: 2.5px; background-color: #ffffff; border-radius: 50%; transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); box-shadow: 0 2px 4px rgba(0,0,0,0.1); } .classic-flat input:checked + .slider { background-color: #4f46e5; border-color: #4f46e5; } .classic-flat input:checked + .slider:before { transform: translateX(21px); width: 22px; } .classic-flat:active .slider:before { width: 24px; }"
   },
   {
     "id": "toggle-ios-native",
     "name": "iOS Style Switch",
-    "description": "Classic mobile interface toggle with standard smooth fluid transition metrics.",
+    "description": "Native organic spring dynamics with physical edge scaling.",
     "html": "<label class=\"ios-switch\"><input type=\"checkbox\"><span class=\"track\"></span></label>",
-    "css": ".ios-switch { position: relative; display: inline-block; width: 51px; height: 31px; } .ios-switch input { opacity: 0; width: 0; height: 0; } .ios-switch .track { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #e9e9ea; border-radius: 31px; transition: background-color 0.3s ease; } .ios-switch .track:before { position: absolute; content: ''; height: 27px; width: 27px; left: 2px; top: 2px; background-color: #ffffff; border-radius: 50%; transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1); box-shadow: 0 3px 8px rgba(0,0,0,0.15); } .ios-switch input:checked + .track { background-color: #34c759; } .ios-switch input:checked + .track:before { transform: translateX(20px); }",
-    "js": ""
+    "css": ".ios-switch { position: relative; display: inline-block; width: 51px; height: 31px; } .ios-switch input { opacity: 0; width: 0; height: 0; } .ios-switch .track { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #e9e9ea; border-radius: 31px; transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1); } .ios-switch .track:before { position: absolute; content: ''; height: 27px; width: 27px; left: 2px; top: 2px; background-color: #ffffff; border-radius: 50%; transition: transform 0.3s cubic-bezier(0.33, 1, 0.68, 1), width 0.2s; box-shadow: 0 3px 8px rgba(0,0,0,0.12), 0 3px 1px rgba(0,0,0,0.04); } .ios-switch input:checked + .track { background-color: #34c759; } .ios-switch input:checked + .track:before { transform: translateX(20px); } .ios-switch:active .track:before { width: 33px; } .ios-switch input:checked:active + .track:before { transform: translateX(14px); width: 33px; }"
   },
   {
     "id": "toggle-day-night",
     "name": "Day Night Switch",
-    "description": "Classic light to dark mode transition layout using standard sliding mechanics.",
-    "html": "<label class=\"day-night\"><input type=\"checkbox\"><span class=\"scene\"></span></label>",
-    "css": ".day-night { position: relative; display: inline-block; width: 54px; height: 28px; } .day-night input { opacity: 0; width: 0; height: 0; } .day-night .scene { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #7dd3fc; border-radius: 28px; transition: background-color 0.35s ease; } .day-night .scene:before { position: absolute; content: ''; height: 22px; width: 22px; left: 3px; bottom: 3px; background-color: #fef08a; border-radius: 50%; transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.35s ease, box-shadow 0.35s ease; } .day-night input:checked + .scene { background-color: #1e1b4b; } .day-night input:checked + .scene:before { transform: translateX(26px); background-color: #e2e8f0; box-shadow: inset -4px -2px 0px 0px #94a3b8; }",
-    "js": ""
+    "description": "Astronomical mode transition with dynamic crater shadows.",
+    "html": "<label class=\"day-night\"><input type=\"checkbox\"><span class=\"scene\"><span class=\"stars\"></span></span></label>",
+    "css": ".day-night { position: relative; display: inline-block; width: 58px; height: 30px; } .day-night input { opacity: 0; width: 0; height: 0; } .day-night .scene { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #38bdf8; border-radius: 30px; overflow: hidden; transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1); } .day-night .stars { position: absolute; top: -10px; right: 10px; width: 2px; height: 2px; background: #fff; border-radius: 50%; opacity: 0; transition: all 0.4s ease; box-shadow: 4px 12px #fff, -6px 8px #fff; } .day-night .scene:before { position: absolute; content: ''; height: 24px; width: 24px; left: 3px; bottom: 3px; background-color: #fbbf24; border-radius: 50%; transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.4s ease, box-shadow 0.4s ease; box-shadow: 0 0 8px #f59e0b; z-index: 2; } .day-night input:checked + .scene { background-color: #0f172a; } .day-night input:checked + .scene .stars { opacity: 1; top: 6px; } .day-night input:checked + .scene:before { transform: translateX(28px); background-color: #e2e8f0; box-shadow: inset -6px -3px 0px 0px #94a3b8, 0 0 0 transparent; }"
   },
   {
     "id": "toggle-hardware-rocker",
     "name": "Hardware Rocker",
-    "description": "Physical style rocker button that tips back and forth depending on active state.",
-    "html": "<label class=\"rocker-switch\"><input type=\"checkbox\"><span class=\"button\"></span></label>",
-    "css": ".rocker-switch { position: relative; display: inline-block; width: 60px; height: 30px; background-color: #1f2937; border-radius: 4px; padding: 2px; } .rocker-switch input { opacity: 0; width: 0; height: 0; } .rocker-switch .button { position: absolute; top: 2px; left: 2px; width: 26px; height: 26px; background-color: #f3f4f6; border-radius: 2px; cursor: pointer; transition: transform 0.15s ease-out; box-shadow: 0 2px 4px rgba(0,0,0,0.3); } .rocker-switch input:checked + .button { transform: translateX(30px); background-color: #ffffff; }",
-    "js": ""
+    "description": "Tactile 3D metallic rocker with realistic angular physics.",
+    "html": "<label class=\"rocker-switch\"><input type=\"checkbox\"><span class=\"base\"><span class=\"button\"><span class=\"mark\"></span></span></span></label>",
+    "css": ".rocker-switch { position: relative; display: inline-block; width: 64px; height: 34px; transform-style: preserve-3d; perspective: 100px; } .rocker-switch input { opacity: 0; width: 0; height: 0; } .rocker-switch .base { position: absolute; width: 100%; height: 100%; background: #1e1e24; border-radius: 6px; padding: 3px; box-sizing: border-box; box-shadow: inset 0 2px 5px rgba(0,0,0,0.8), 0 1px 0 rgba(255,255,255,0.1); } .rocker-switch .button { display: block; width: 100%; height: 100%; background: linear-gradient(to bottom, #3a3a42, #2d2d35); border-radius: 4px; position: relative; transition: transform 0.15s cubic-bezier(0.2, 0, 0, 1); transform: rotateY(-12deg); box-shadow: -3px 0 5px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.1); transform-origin: left center; } .rocker-switch .mark { position: absolute; top: 25%; left: 50%; transform: translateX(-50%); width: 4px; height: 50%; background: #ef4444; border-radius: 2px; box-shadow: 0 0 6px #ef4444; transition: background 0.15s; } .rocker-switch input:checked + .base .button { transform: rotateY(12deg); transform-origin: right center; background: linear-gradient(to bottom, #2d2d35, #3a3a42); box-shadow: 3px 0 5px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.1); } .rocker-switch input:checked + .base .mark { background: #22c55e; box-shadow: 0 0 6px #22c55e; }"
   },
   {
     "id": "toggle-minimal-white",
     "name": "Minimal White Slider",
-    "description": "Clean, high-end white-on-grey modern UI switch utilizing simple structural lines.",
+    "description": "Clean, luxury aesthetic slider with magnetic tracking.",
     "html": "<label class=\"min-white\"><input type=\"checkbox\"><span class=\"bg\"><span class=\"dot\"></span></span></label>",
-    "css": ".min-white { display: inline-block; cursor: pointer; } .min-white input { display: none; } .min-white .bg { display: block; width: 40px; height: 22px; background: #e5e7eb; border-radius: 11px; position: relative; transition: background 0.2s ease; } .min-white .dot { position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; background: #ffffff; border-radius: 50%; transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1); box-shadow: 0 1px 2px rgba(0,0,0,0.1); } .min-white input:checked + .bg { background: #000000; } .min-white input:checked + .bg .dot { transform: translateX(18px); }",
-    "js": ""
+    "css": ".min-white { display: inline-block; cursor: pointer; } .min-white input { display: none; } .min-white .bg { display: block; width: 46px; height: 16px; background: #e2e8f0; border-radius: 20px; position: relative; transition: all 0.3s ease; top: 6px; } .min-white .dot { position: absolute; top: -5px; left: 0; width: 26px; height: 26px; background: #ffffff; border-radius: 50%; transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), background 0.3s, box-shadow 0.3s; box-shadow: 0 3px 6px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.1); } .min-white input:checked + .bg { background: #1e293b; } .min-white input:checked + .bg .dot { transform: translateX(20px); background: #f8fafc; box-shadow: 0 4px 12px rgba(0,0,0,0.15), 0 1px 3px rgba(0,0,0,0.2); }"
   },
   {
     "id": "toggle-tactile-button",
     "name": "Tactile Push Button",
-    "description": "A traditional push-in, push-out mechanical button layout with physical depth styling.",
-    "html": "<label class=\"tactile-btn\"><input type=\"checkbox\"><span class=\"btn-face\"></span></label>",
-    "css": ".tactile-btn { display: inline-block; position: relative; width: 32px; height: 32px; background: #d1d5db; border-radius: 4px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.1); padding: 2px; box-sizing: border-box; } .tactile-btn input { opacity: 0; width: 0; height: 0; } .tactile-btn .btn-face { display: block; width: 100%; height: 100%; background: #ffffff; border-radius: 2px; cursor: pointer; box-shadow: 0 3px 0 #9ca3af, 0 4px 6px rgba(0,0,0,0.1); transition: all 0.1s ease; } .tactile-btn input:checked + .btn-face { transform: translateY(3px); box-shadow: 0 0px 0 transparent, 0 1px 2px rgba(0,0,0,0.1); background: #f3f4f6; }",
-    "js": ""
+    "description": "Mechanical piston button response with deep drop shadows.",
+    "html": "<label class=\"tactile-btn\"><input type=\"checkbox\"><span class=\"btn-container\"><span class=\"btn-face\"><span class=\"led\"></span></span></span></label>",
+    "css": ".tactile-btn { display: inline-block; position: relative; width: 40px; height: 40px; cursor: pointer; } .tactile-btn input { opacity: 0; width: 0; height: 0; } .tactile-btn .btn-container { display: block; width: 100%; height: 100%; background: #1e293b; border-radius: 8px; padding: 3px; box-sizing: border-box; box-shadow: 0 4px 6px rgba(0,0,0,0.2), inset 0 1px 2px rgba(255,255,255,0.1); } .tactile-btn .btn-face { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: linear-gradient(to bottom, #f8fafc, #e2e8f0); border-radius: 6px; box-shadow: 0 4px 0 #cbd5e1, inset 0 1px 0 #ffffff; transition: all 0.1s cubic-bezier(0.4, 0, 0.2, 1); } .tactile-btn .led { width: 6px; height: 6px; background: #94a3b8; border-radius: 50%; box-shadow: inset 0 1px 1px rgba(0,0,0,0.2); transition: all 0.1s; } .tactile-btn input:checked + .btn-container .btn-face { transform: translateY(3px); box-shadow: 0 1px 0 #cbd5e1, inset 0 1px 2px rgba(0,0,0,0.1); background: linear-gradient(to bottom, #e2e8f0, #cbd5e1); } .tactile-btn input:checked + .btn-container .led { background: #38bdf8; box-shadow: 0 0 8px #38bdf8, 0 0 2px #38bdf8; }"
   },
   {
     "id": "toggle-radio-check",
     "name": "Classic Checkbox Node",
-    "description": "Standard form interface layout styling that fills up dynamically from the center.",
-    "html": "<label class=\"radio-check\"><input type=\"checkbox\"><span class=\"box\"></span></label>",
-    "css": ".radio-check { display: inline-block; cursor: pointer; } .radio-check input { display: none; } .radio-check .box { display: block; width: 22px; height: 22px; border: 2px solid #9ca3af; border-radius: 4px; position: relative; transition: all 0.2s ease; } .radio-check .box:after { content: ''; position: absolute; opacity: 0; top: 4px; left: 4px; width: 10px; height: 10px; background: #2563eb; border-radius: 1px; transform: scale(0.6); transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275); } .radio-check input:checked + .box { border-color: #2563eb; } .radio-check input:checked + .box:after { opacity: 1; transform: scale(1); }",
-    "js": ""
+    "description": "Blueprint style interface with geometric path mask scaling.",
+    "html": "<label class=\"radio-check\"><input type=\"checkbox\"><span class=\"box\"><svg viewBox=\"0 0 14 14\"><path d=\"M2 7l4 4 6-7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></label>",
+    "css": ".radio-check { display: inline-block; cursor: pointer; } .radio-check input { display: none; } .radio-check .box { display: block; width: 24px; height: 24px; border: 2px solid #cbd5e1; border-radius: 6px; position: relative; background: #ffffff; transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1); overflow: hidden; } .radio-check .box svg { width: 100%; height: 100%; padding: 3px; box-sizing: border-box; stroke-dasharray: 20; stroke-dashoffset: 20; transition: stroke-dashoffset 0.25s cubic-bezier(0.4, 0, 0.2, 1) 0.05s; } .radio-check input:checked + .box { border-color: #2563eb; background: #2563eb; animation: check-pop 0.3s ease-out; } .radio-check input:checked + .box svg { stroke-dashoffset: 0; } @keyframes check-pop { 0% { transform: scale(1); } 50% { transform: scale(0.9); } 100% { transform: scale(1); } }"
   },
   {
     "id": "toggle-industrial-slide",
     "name": "Industrial Slide Lever",
-    "description": "Heavy instrumentation channel frame carrying a simple rectangular sliding element.",
-    "html": "<label class=\"ind-slide\"><input type=\"checkbox\"><span class=\"track\"><span class=\"lever\"></span></span></label>",
-    "css": ".ind-slide { display: inline-block; cursor: pointer; } .ind-slide input { display: none; } .ind-slide .track { display: block; width: 50px; height: 16px; background: #374151; border-radius: 2px; position: relative; margin: 6px 0; } .ind-slide .lever { position: absolute; top: -5px; left: 0; width: 18px; height: 26px; background: #e5e7eb; border: 1px solid #9ca3af; border-radius: 2px; box-shadow: 0 2px 4px rgba(0,0,0,0.2); transition: transform 0.15s linear; } .ind-slide input:checked + .track .lever { transform: translateX(32px); background: #ffffff; }",
-    "js": ""
+    "description": "Heavy instrumentation slot track with high-friction ridges.",
+    "html": "<label class=\"ind-slide\"><input type=\"checkbox\"><span class=\"panel\"><span class=\"track\"><span class=\"lever\"><span class=\"ridges\"></span></span></span></span></label>",
+    "css": ".ind-slide { display: inline-block; cursor: pointer; } .ind-slide input { display: none; } .ind-slide .panel { display: block; background: #27272a; padding: 6px 8px; border-radius: 4px; box-shadow: inset 0 1px 3px rgba(0,0,0,0.5), 0 1px 0 rgba(255,255,255,0.05); } .ind-slide .track { display: block; width: 54px; height: 14px; background: #18181b; border-radius: 7px; position: relative; box-shadow: inset 0 2px 4px rgba(0,0,0,0.6); } .ind-slide .lever { position: absolute; top: -6px; left: 0; width: 20px; height: 26px; background: linear-gradient(to right, #d4d4d8, #e4e4e7, #a1a1aa); border-radius: 3px; box-shadow: 0 3px 6px rgba(0,0,0,0.4), inset 0 1px 0 #fff; transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1); display: flex; align-items: center; justify-content: center; } .ind-slide .ridges { width: 8px; height: 12px; border-left: 2px solid #71717a; border-right: 2px solid #71717a; position: relative; } .ind-slide .ridges::before { content: ''; position: absolute; left: 3px; width: 2px; height: 100%; background: #71717a; } .ind-slide input:checked + .panel .lever { transform: translateX(34px); background: linear-gradient(to right, #a3e635, #84cc16, #65a30d); } .ind-slide input:checked + .panel .ridges, .ind-slide input:checked + .panel .ridges::before { background: #4d7c0f; border-color: #4d7c0f; }"
   },
   {
     "id": "toggle-on-off-text",
     "name": "On Off Text Switch",
-    "description": "Standard textual status utility displaying direct state readings inside the layout track.",
-    "html": "<label class=\"on-off-switch\"><input type=\"checkbox\"><span class=\"slider-text\"></span></label>",
-    "css": ".on-off-switch { position: relative; display: inline-block; width: 62px; height: 28px; } .on-off-switch input { opacity: 0; width: 0; height: 0; } .on-off-switch .slider-text { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #ef4444; border-radius: 4px; transition: 0.25s; } .on-off-switch .slider-text:before { position: absolute; content: 'OFF'; font-family: sans-serif; font-size: 10px; font-weight: bold; color: #ef4444; text-align: center; line-height: 20px; height: 20px; width: 28px; left: 4px; bottom: 4px; background-color: #ffffff; border-radius: 2px; transition: transform 0.2s ease, content 0s; } .on-off-switch input:checked + .slider-text { background-color: #22c55e; } .on-off-switch input:checked + .slider-text:before { transform: translateX(26px); content: 'ON'; color: #22c55e; }",
-    "js": ""
+    "description": "Bold typographic container switch with active color chambers.",
+    "html": "<label class=\"on-off-switch\"><input type=\"checkbox\"><span class=\"slider-text\"><span class=\"state-off\">OFF</span><span class=\"state-on\">ON</span><span class=\"block\"></span></span></label>",
+    "css": ".on-off-switch { position: relative; display: inline-block; width: 70px; height: 32px; } .on-off-switch input { opacity: 0; width: 0; height: 0; } .on-off-switch .slider-text { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #f1f5f9; border: 2px solid #cbd5e1; border-radius: 8px; font-family: 'Arial Black', sans-serif; font-size: 11px; font-weight: 900; overflow: hidden; transition: all 0.25s; } .on-off-switch .state-off, .on-off-switch .state-on { position: absolute; top: 50%; transform: translateY(-50%); width: 50%; text-align: center; z-index: 1; transition: all 0.25s; } .on-off-switch .state-off { right: 2px; color: #94a3b8; } .on-off-switch .state-on { left: 2px; color: #ffffff; opacity: 0; } .on-off-switch .block { position: absolute; height: 24px; width: 30px; left: 2px; bottom: 2px; background-color: #ef4444; border-radius: 5px; transition: transform 0.25s cubic-bezier(0.19, 1, 0.22, 1), background-color 0.25s; box-shadow: 0 2px 4px rgba(239,68,68,0.3); } .on-off-switch input:checked + .slider-text { border-color: #22c55e; background-color: #f0fdf4; } .on-off-switch input:checked + .slider-text .block { transform: translateX(32px); background-color: #22c55e; box-shadow: 0 2px 4px rgba(34,197,94,0.3); } .on-off-switch input:checked + .slider-text .state-off { opacity: 0; } .on-off-switch input:checked + .slider-text .state-on { opacity: 1; }"
   },
   {
     "id": "toggle-rounded-button",
     "name": "Classic Rounded Tab",
-    "description": "A simple segmented control pill option layout with a basic toggle shift animation.",
-    "html": "<label class=\"rounded-tab\"><input type=\"checkbox\"><span class=\"base\"><span class=\"tab\"></span></span></label>",
-    "css": ".rounded-tab { display: inline-block; cursor: pointer; } .rounded-tab input { display: none; } .rounded-tab .base { display: block; width: 56px; height: 30px; background: #f3f4f6; border: 1px solid #d1d5db; border-radius: 15px; position: relative; padding: 2px; box-sizing: border-box; } .rounded-tab .tab { position: absolute; top: 2px; left: 2px; width: 24px; height: 24px; background: #ffffff; border-radius: 50%; box-shadow: 0 1px 3px rgba(0,0,0,0.1); transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1); } .rounded-tab input:checked + .base .tab { transform: translateX(26px); }",
-    "js": ""
+    "description": "Modern tracking dot with smooth micro-translations.",
+    "html": "<label class=\"rounded-tab\"><input type=\"checkbox\"><span class=\"base\"><span class=\"tab\"><span class=\"icon\"></span></span></span></label>",
+    "css": ".rounded-tab { display: inline-block; cursor: pointer; } .rounded-tab input { display: none; } .rounded-tab .base { display: block; width: 60px; height: 32px; background: #f1f5f9; border-radius: 30px; position: relative; padding: 3px; box-sizing: border-box; box-shadow: inset 0 2px 4px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; } .rounded-tab .tab { position: absolute; top: 2px; left: 2px; width: 26px; height: 26px; background: #ffffff; border-radius: 50%; box-shadow: 0 3px 6px rgba(15,23,42,0.1); transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1); display: flex; align-items: center; justify-content: center; } .rounded-tab .icon { width: 8px; height: 8px; border-radius: 50%; border: 2px solid #64748b; transition: all 0.3s; } .rounded-tab input:checked + .base { background: #e0f2fe; border-color: #bae6fd; } .rounded-tab input:checked + .base .tab { transform: translateX(28px); } .rounded-tab input:checked + .base .icon { border-color: #0284c7; background: #0284c7; transform: scale(1.2); }"
   },
   {
     "id": "toggle-terminal-pill",
     "name": "Terminal Pill Toggle",
-    "description": "Retro instrumentation look using stark contrast monochrome structural states.",
-    "html": "<label class=\"term-pill\"><input type=\"checkbox\"><span class=\"frame\"><span class=\"block\"></span></span></label>",
-    "css": ".term-pill { display: inline-block; cursor: pointer; } .term-pill input { display: none; } .term-pill .frame { display: block; width: 44px; height: 20px; border: 2px solid #000000; background: #ffffff; position: relative; } .term-pill .block { position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; background: #000000; transition: transform 0.1s linear; } .term-pill input:checked + .frame .block { transform: translateX(24px); }",
-    "js": ""
+    "description": "Retro computing mainframe style with matrix glow nodes.",
+    "html": "<label class=\"term-pill\"><input type=\"checkbox\"><span class=\"frame\"><span class=\"indicator\"></span><span class=\"label\">SYS_OP</span></span></label>",
+    "css": ".term-pill { display: inline-block; cursor: pointer; } .term-pill input { display: none; } .term-pill .frame { display: flex; align-items: center; width: 90px; height: 28px; border: 2px solid #00ff66; background: #050505; position: relative; padding: 0 8px; box-sizing: border-box; justify-content: space-between; } .term-pill .label { font-family: monospace; font-size: 11px; font-weight: bold; color: #00ff66; text-shadow: 0 0 4px rgba(0,255,102,0.6); user-select: none; } .term-pill .indicator { width: 14px; height: 14px; background: #141414; border: 1px solid #333; transition: all 0.15s steps(4); } .term-pill input:checked + .frame { border-color: #00ff66; box-shadow: 0 0 8px rgba(0,255,102,0.3); } .term-pill input:checked + .frame .indicator { background: #00ff66; box-shadow: 0 0 6px #00ff66; border-color: #00ff66; transform: rotate(90deg); }"
   },
   {
     "id": "toggle-soft-dimmer",
     "name": "Soft Dimmer Slider",
-    "description": "Smooth ambient system dashboard utility mapping clean greyscale tone updates.",
-    "html": "<label class=\"soft-dimmer\"><input type=\"checkbox\"><span class=\"track\"></span></label>",
-    "css": ".soft-dimmer { position: relative; display: inline-block; width: 48px; height: 24px; } .soft-dimmer input { opacity: 0; width: 0; height: 0; } .soft-dimmer .track { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #9ca3af; border-radius: 12px; cursor: pointer; transition: background 0.3s ease; } .soft-dimmer .track:before { position: absolute; content: ''; height: 18px; width: 18px; left: 3px; bottom: 3px; background: #ffffff; border-radius: 50%; transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1); } .soft-dimmer input:checked + .track { background: #4b5563; } .soft-dimmer input:checked + .track:before { transform: translateX(24px); }",
-    "js": ""
+    "description": "Minimal illumination dashboard with smooth blur rings.",
+    "html": "<label class=\"soft-dimmer\"><input type=\"checkbox\"><span class=\"track\"><span class=\"glow\"></span></span></label>",
+    "css": ".soft-dimmer { position: relative; display: inline-block; width: 52px; height: 26px; } .soft-dimmer input { opacity: 0; width: 0; height: 0; } .soft-dimmer .track { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #334155; border-radius: 30px; cursor: pointer; transition: background 0.4s ease; } .soft-dimmer .track:before { position: absolute; content: ''; height: 20px; width: 20px; left: 3px; bottom: 3px; background: #ffffff; border-radius: 50%; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); z-index: 2; box-shadow: 0 2px 4px rgba(0,0,0,0.2); } .soft-dimmer .glow { position: absolute; height: 20px; width: 20px; left: 3px; bottom: 3px; background: #fbbf24; border-radius: 50%; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s; opacity: 0; filter: blur(4px); z-index: 1; } .soft-dimmer input:checked + .track { background: #6366f1; } .soft-dimmer input:checked + .track:before { transform: translateX(26px); } .soft-dimmer input:checked + .track .glow { transform: translateX(26px); opacity: 1; }"
   },
   {
     "id": "toggle-micro-switch",
     "name": "Micro Static Switch",
-    "description": "Ultra compact status layout designed for dense system settings panels.",
+    "description": "Ultra-dense telemetry node with precision alignment layout.",
     "html": "<label class=\"micro-switch\"><input type=\"checkbox\"><span class=\"base\"></span></label>",
-    "css": ".micro-switch { position: relative; display: inline-block; width: 34px; height: 18px; } .micro-switch input { opacity: 0; width: 0; height: 0; } .micro-switch .base { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #d1d5db; border-radius: 9px; cursor: pointer; transition: background 0.2s; } .micro-switch .base:before { position: absolute; content: ''; height: 14px; width: 14px; left: 2px; bottom: 2px; background: #ffffff; border-radius: 50%; transition: transform 0.2s; } .micro-switch input:checked + .base { background: #4f46e5; } .micro-switch input:checked + .base:before { transform: translateX(16px); }",
-    "js": ""
+    "css": ".micro-switch { position: relative; display: inline-block; width: 36px; height: 16px; } .micro-switch input { opacity: 0; width: 0; height: 0; } .micro-switch .base { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #cbd5e1; border-radius: 10px; cursor: pointer; transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .micro-switch .base:before { position: absolute; content: ''; height: 12px; width: 12px; left: 2px; bottom: 2px; background: #ffffff; border-radius: 50%; transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1); box-shadow: 0 1px 2px rgba(0,0,0,0.1); } .micro-switch input:checked + .base { background: #0284c7; } .micro-switch input:checked + .base:before { transform: translateX(20px); }"
   },
   {
     "id": "toggle-bold-border",
     "name": "Bold Border Frame",
-    "description": "High accessibility line layout using clear thick borders and precise indicator travel.",
+    "description": "Brutalist high-contrast outlines with geometric square handles.",
     "html": "<label class=\"bold-border\"><input type=\"checkbox\"><span class=\"box\"><span class=\"handle\"></span></span></label>",
-    "css": ".bold-border { display: inline-block; cursor: pointer; } .bold-border input { display: none; } .bold-border .box { display: block; width: 52px; height: 28px; border: 3px solid #1f2937; border-radius: 14px; background: transparent; position: relative; box-sizing: border-box; } .bold-border .handle { position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; background: #1f2937; border-radius: 50%; transition: transform 0.15s ease; } .bold-border input:checked + .box .handle { transform: translateX(24px); }",
-    "js": ""
+    "css": ".bold-border { display: inline-block; cursor: pointer; } .bold-border input { display: none; } .bold-border .box { display: block; width: 56px; height: 32px; border: 3px solid #000000; border-radius: 0px; background: #ffffff; position: relative; box-sizing: border-box; box-shadow: 4px 4px 0px #000000; transition: all 0.15s ease; } .bold-border .handle { position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; background: #000000; border-radius: 0px; transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1); } .bold-border input:checked + .box { background: #ffe600; } .bold-border input:checked + .box .handle { transform: translateX(24px); }"
   },
   {
     "id": "toggle-square-split",
     "name": "Square Segmented Gate",
-    "description": "Two distinct blocks that alternate highlights to indicate system active state.",
-    "html": "<label class=\"square-split\"><input type=\"checkbox\"><span class=\"container\"><span class=\"left\"></span><span class=\"right\"></span></span></label>",
-    "css": ".square-split { display: inline-block; cursor: pointer; } .square-split input { display: none; } .square-split .container { display: flex; width: 50px; height: 26px; background: #f3f4f6; border: 1px solid #cdcdd2; padding: 2px; box-sizing: border-box; gap: 2px; } .square-split .container span { flex: 1; transition: background 0.1s ease; } .square-split .left { background: #4b5563; } .square-split .right { background: transparent; } .square-split input:checked + .container .left { background: transparent; } .square-split input:checked + .container .right { background: #4b5563; }",
-    "js": ""
+    "description": "Architectural block system with alternating option filters.",
+    "html": "<label class=\"square-split\"><input type=\"checkbox\"><span class=\"container\"><span class=\"slider\"></span><span class=\"label-left\">A</span><span class=\"label-right\">B</span></span></label>",
+    "css": ".square-split { display: inline-block; cursor: pointer; } .square-split input { display: none; } .square-split .container { display: flex; width: 64px; height: 32px; background: #1e293b; border-radius: 6px; padding: 3px; box-sizing: border-box; position: relative; align-items: center; justify-content: space-between; } .square-split .label-left, .square-split .label-right { font-family: sans-serif; font-size: 11px; font-weight: bold; color: #94a3b8; width: 26px; text-align: center; z-index: 2; transition: color 0.2s; user-select: none; } .square-split .slider { position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; background: #ffffff; border-radius: 4px; z-index: 1; transition: transform 0.25s cubic-bezier(0.25, 1, 0.5, 1); box-shadow: 0 2px 4px rgba(0,0,0,0.15); } .square-split input:checked + .container .slider { transform: translateX(32px); } .square-split input:checked + .container .label-right { color: #0f172a; } .square-split input:not(:checked) + .container .label-left { color: #0f172a; }"
   },
   {
     "id": "toggle-power-icon",
     "name": "Classic Power Button",
-    "description": "Traditional universal circular power symbol mapping system running parameters.",
-    "html": "<label class=\"power-icon\"><input type=\"checkbox\"><div class=\"ring\"></div></label>",
-    "css": ".power-icon { display: inline-block; cursor: pointer; } .power-icon input { display: none; } .power-icon .ring { width: 36px; height: 36px; border-radius: 50%; border: 3px solid #d1d5db; box-sizing: border-box; position: relative; transition: all 0.2s ease; } .power-icon .ring:before { content: ''; position: absolute; top: 2px; left: 14px; width: 3px; height: 12px; background: #d1d5db; transition: all 0.2s ease; } .power-icon input:checked + .ring { border-color: #2563eb; } .power-icon input:checked + .ring:before { background: #2563eb; }",
-    "js": ""
+    "description": "Deck power node featuring radial loop status fields.",
+    "html": "<label class=\"power-icon\"><input type=\"checkbox\"><div class=\"ring\"><div class=\"line\"></div></div></label>",
+    "css": ".power-icon { display: inline-block; cursor: pointer; } .power-icon input { display: none; } .power-icon .ring { width: 44px; height: 44px; border-radius: 50%; border: 3px solid #e2e8f0; background: #ffffff; box-sizing: border-box; position: relative; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; align-items: center; justify-content: center; } .power-icon .line { width: 3px; height: 14px; background: #94a3b8; position: absolute; top: 6px; border-radius: 2px; transition: all 0.3s ease; } .power-icon input:checked + .ring { border-color: #ef4444; box-shadow: 0 0 12px rgba(239,68,68,0.2); background: #fef2f2; } .power-icon input:checked + .ring .line { background: #ef4444; height: 16px; }"
   },
   {
     "id": "toggle-volume-mute",
     "name": "Volume Action Switch",
-    "description": "Audio console style status slide running along a standard inset channel track.",
-    "html": "<label class=\"vol-mute\"><input type=\"checkbox\"><span class=\"track\"><span class=\"node\"></span></span></label>",
-    "css": ".vol-mute { display: inline-block; cursor: pointer; } .vol-mute input { display: none; } .vol-mute .track { display: block; width: 46px; height: 8px; background: #cbd5e1; border-radius: 4px; position: relative; margin: 10px 0; } .vol-mute .node { position: absolute; top: -6px; left: 0; width: 20px; height: 20px; background: #ffffff; border: 1px solid #94a3b8; border-radius: 50%; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1); } .vol-mute input:checked + .track { background: #94a3b8; } .vol-mute input:checked + .track .node { transform: translateX(26px); }",
-    "js": ""
+    "description": "Studio array slider with precise variable track travel.",
+    "html": "<label class=\"vol-mute\"><input type=\"checkbox\"><span class=\"track\"><span class=\"fill\"></span><span class=\"node\"></span></span></label>",
+    "css": ".vol-mute { display: inline-block; cursor: pointer; } .vol-mute input { display: none; } .vol-mute .track { display: block; width: 54px; height: 6px; background: #e2e8f0; border-radius: 3px; position: relative; margin: 12px 0; } .vol-mute .fill { position: absolute; top: 0; left: 0; height: 100%; width: 0%; background: #3b82f6; border-radius: 3px; transition: width 0.2s cubic-bezier(0.4, 0, 0.2, 1); } .vol-mute .node { position: absolute; top: -7px; left: 0; width: 20px; height: 20px; background: #ffffff; border: 2px solid #3b82f6; border-radius: 50%; box-shadow: 0 2px 4px rgba(59,130,246,0.2); transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1); } .vol-mute input:checked + .track .fill { width: 100%; } .vol-mute input:checked + .track .node { transform: translateX(34px); }"
   },
   {
     "id": "toggle-vintage-dial",
     "name": "Vintage Rotary Notch",
-    "description": "Simulated hardware pointer dial tracking angular movement upon user input click.",
-    "html": "<label class=\"vintage-dial\"><input type=\"checkbox\"><span class=\"dial\"><span class=\"pointer\"></span></span></label>",
-    "css": ".vintage-dial { display: inline-block; cursor: pointer; } .vintage-dial input { display: none; } .vintage-dial .dial { display: block; width: 34px; height: 34px; background: #e5e7eb; border: 2px solid #9ca3af; border-radius: 50%; position: relative; transition: transform 0.2s ease; } .vintage-dial .pointer { position: absolute; top: 2px; left: 14px; width: 2px; height: 10px; background: #374151; } .vintage-dial input:checked + .dial { transform: rotate(90deg); }",
-    "js": ""
+    "description": "Rotational Hi-Fi console dial with physical torque response.",
+    "html": "<label class=\"vintage-dial\"><input type=\"checkbox\"><span class=\"housing\"><span class=\"dial\"><span class=\"pointer\"></span></span></span></label>",
+    "css": ".vintage-dial { display: inline-block; cursor: pointer; } .vintage-dial input { display: none; } .vintage-dial .housing { display: block; padding: 4px; background: #e2e8f0; border-radius: 50%; box-shadow: inset 0 1px 3px rgba(0,0,0,0.2); } .vintage-dial .dial { display: block; width: 36px; height: 36px; background: linear-gradient(135deg, #ffffff, #cbd5e1); border-radius: 50%; position: relative; transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); box-shadow: 0 3px 6px rgba(0,0,0,0.15); } .vintage-dial .pointer { position: absolute; top: 4px; left: 50%; transform: translateX(-50%); width: 3px; height: 10px; background: #ef4444; border-radius: 1px; } .vintage-dial input:checked + .housing .dial { transform: rotate(135deg); }"
   },
   {
     "id": "toggle-corporate-pill",
     "name": "Enterprise Data Toggle",
-    "description": "Professional clean slate control setup prioritizing structural clarity above all.",
-    "html": "<label class=\"corp-pill\"><input type=\"checkbox\"><span class=\"base\"></span></label>",
-    "css": ".corp-pill { position: relative; display: inline-block; width: 44px; height: 24px; } .corp-pill input { opacity: 0; width: 0; height: 0; } .corp-pill .base { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #e2e8f0; border-radius: 4px; cursor: pointer; transition: background 0.15s ease; } .corp-pill .base:before { position: absolute; content: ''; height: 18px; width: 18px; left: 3px; bottom: 3px; background: #ffffff; border-radius: 2px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); transition: transform 0.15s ease; } .corp-pill input:checked + .base { background: #1e3a8a; } .corp-pill input:checked + .base:before { transform: translateX(20px); }",
-    "js": ""
+    "description": "Clean metrics switch running clear data validation flags.",
+    "html": "<label class=\"corp-pill\"><input type=\"checkbox\"><span class=\"base\"><span class=\"indicator\"></span></span></label>",
+    "css": ".corp-pill { position: relative; display: inline-block; width: 52px; height: 26px; } .corp-pill input { opacity: 0; width: 0; height: 0; } .corp-pill .base { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 4px; cursor: pointer; transition: all 0.15s ease; } .corp-pill .indicator { position: absolute; height: 18px; width: 18px; left: 3px; bottom: 2.5px; background: #94a3b8; border-radius: 2px; transition: transform 0.15s ease, background-color 0.15s; } .corp-pill input:checked + .base { border-color: #1e3a8a; background: #eff6ff; } .corp-pill input:checked + .base .indicator { transform: translateX(26px); background: #1e3a8a; }"
   },
   {
     "id": "toggle-check-slide",
     "name": "Checkmark Slide Track",
-    "description": "Standard utility line switch integrating active state validation inside the handle track.",
-    "html": "<label class=\"check-slide\"><input type=\"checkbox\"><span class=\"bg\"></span></label>",
-    "css": ".check-slide { position: relative; display: inline-block; width: 48px; height: 26px; } .check-slide input { opacity: 0; width: 0; height: 0; } .check-slide .bg { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #d1d5db; border-radius: 13px; cursor: pointer; transition: background 0.2s; } .check-slide .bg:before { position: absolute; content: ''; height: 20px; width: 20px; left: 3px; bottom: 3px; background: #ffffff; border-radius: 50%; transition: transform 0.2s ease; box-shadow: 0 1px 3px rgba(0,0,0,0.1); } .check-slide input:checked + .bg { background: #059669; } .check-slide input:checked + .bg:before { transform: translateX(22px); }",
-    "js": ""
+    "description": "Logic track shifting dynamically from crosses to check marks.",
+    "html": "<label class=\"check-slide\"><input type=\"checkbox\"><span class=\"bg\"><span class=\"handle\"><span class=\"symbol\"></span></span></span></label>",
+    "css": ".check-slide { position: relative; display: inline-block; width: 56px; height: 30px; } .check-slide input { opacity: 0; width: 0; height: 0; } .check-slide .bg { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #fee2e2; border-radius: 15px; cursor: pointer; transition: background 0.25s; } .check-slide .handle { position: absolute; height: 24px; width: 24px; left: 3px; bottom: 3px; background: #ef4444; border-radius: 50%; transition: transform 0.25s cubic-bezier(0.25, 1, 0.5, 1), background-color 0.25s; box-shadow: 0 2px 4px rgba(0,0,0,0.15); display: flex; align-items: center; justify-content: center; } .check-slide .symbol { position: relative; width: 10px; height: 10px; display: flex; align-items: center; justify-content: center; } .check-slide .symbol::before, .check-slide .symbol::after { content: ''; position: absolute; width: 2px; height: 10px; background: #ffffff; transition: all 0.25s; } .check-slide .symbol::before { transform: rotate(45deg); } .check-slide .symbol::after { transform: rotate(-45deg); } .check-slide input:checked + .bg { background: #dcfce7; } .check-slide input:checked + .bg .handle { transform: translateX(26px); background: #22c55e; } .check-slide input:checked + .bg .symbol::before { transform: rotate(45deg) translate(1px, -2px); height: 6px; } .check-slide input:checked + .bg .symbol::after { transform: rotate(-45deg) translate(2px, 2px); height: 11px; }"
   },
   {
     "id": "toggle-sun-moon-flat",
     "name": "Flat Light Dark Tab",
-    "description": "Simple geometric layout switching positions on a clean flat structural backplate.",
-    "html": "<label class=\"sun-moon-flat\"><input type=\"checkbox\"><span class=\"plate\"><span class=\"node\"></span></span></label>",
-    "css": ".sun-moon-flat { display: inline-block; cursor: pointer; } .sun-moon-flat input { display: none; } .sun-moon-flat .plate { display: block; width: 52px; height: 26px; background: #cbd5e1; border-radius: 13px; position: relative; transition: background 0.25s ease; } .sun-moon-flat .node { position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; background: #ffffff; border-radius: 50%; transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1); } .sun-moon-flat input:checked + .plate { background: #475569; } .sun-moon-flat input:checked + .plate .node { transform: translateX(26px); }",
-    "js": ""
+    "description": "Horizon vector switch tracking basic sky coordinates.",
+    "html": "<label class=\"sun-moon-flat\"><input type=\"checkbox\"><span class=\"plate\"><span class=\"ray\"></span></span></label>",
+    "css": ".sun-moon-flat { display: inline-block; cursor: pointer; } .sun-moon-flat input { display: none; } .sun-moon-flat .plate { display: block; width: 54px; height: 28px; background: #e2e8f0; border-radius: 14px; position: relative; transition: background 0.3s ease; } .sun-moon-flat .ray { position: absolute; top: 4px; left: 4px; width: 20px; height: 20px; background: #f59e0b; border-radius: 50%; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s; box-shadow: 0 0 0 4px rgba(245,158,11,0.2); } .sun-moon-flat input:checked + .plate { background: #1e293b; } .sun-moon-flat input:checked + .plate .ray { transform: translateX(26px); background: #f1f5f9; box-shadow: -4px 2px 0 #94a3b8; }"
   },
   {
     "id": "toggle-inset-bezel",
     "name": "Inset Bezel Switch",
-    "description": "Deeply recessed physical layout appearance hosting a solid sliding choice node.",
+    "description": "Sub-surface control slot embedded in a high-contrast bezel.",
     "html": "<label class=\"inset-bezel\"><input type=\"checkbox\"><span class=\"slot\"><span class=\"block\"></span></span></label>",
-    "css": ".inset-bezel { display: inline-block; cursor: pointer; } .inset-bezel input { display: none; } .inset-bezel .slot { display: block; width: 46px; height: 22px; background: #e5e7eb; border-radius: 4px; box-shadow: inset 0 2px 4px rgba(0,0,0,0.15); position: relative; } .inset-bezel .block { position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 2px; box-shadow: 0 1px 2px rgba(0,0,0,0.1); transition: transform 0.15s ease; } .inset-bezel input:checked + .slot .block { transform: translateX(24px); }",
-    "js": ""
+    "css": ".inset-bezel { display: inline-block; cursor: pointer; } .inset-bezel input { display: none; } .inset-bezel .slot { display: block; width: 52px; height: 24px; background: #1e1e1e; border-radius: 20px; box-shadow: inset 0 3px 6px rgba(0,0,0,0.6), 0 1px 1px rgba(255,255,255,0.1); position: relative; border: 1px solid #2d2d2d; } .inset-bezel .block { position: absolute; top: 1px; left: 1px; width: 20px; height: 20px; background: linear-gradient(to bottom, #444, #222); border-radius: 50%; box-shadow: 0 2px 4px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.2); transition: transform 0.2s cubic-bezier(0.25, 1, 0.5, 1); } .inset-bezel input:checked + .slot { background: #0284c7; box-shadow: inset 0 2px 4px rgba(0,0,0,0.4); } .inset-bezel input:checked + .slot .block { transform: translateX(28px); background: linear-gradient(to bottom, #fff, #e2e8f0); }"
   },
   {
     "id": "toggle-desk-lamp",
     "name": "Desk Lamp Pull",
-    "description": "Vertical motion switch mimicking a physical pull-cord utility configuration.",
-    "html": "<label class=\"desk-lamp\"><input type=\"checkbox\"><span class=\"cord\"><span class=\"fob\"></span></span></label>",
-    "css": ".desk-lamp { display: inline-block; cursor: pointer; padding: 0 10px; } .desk-lamp input { display: none; } .desk-lamp .cord { display: block; width: 2px; height: 32px; background: #9ca3af; position: relative; transition: height 0.1s ease; } .desk-lamp .fob { position: absolute; bottom: -8px; left: -4px; width: 10px; height: 10px; background: #374151; border-radius: 50%; } .desk-lamp input:checked + .cord { height: 42px; background: #2563eb; } .desk-lamp input:checked + .cord .fob { background: #2563eb; }",
-    "js": ""
+    "description": "Gravity cord loop running active acceleration pull dynamics.",
+    "html": "<label class=\"desk-lamp\"><input type=\"checkbox\"><span class=\"mount\"><span class=\"cord\"><span class=\"fob\"></span></span></span></label>",
+    "css": ".desk-lamp { display: inline-block; cursor: pointer; padding: 0 15px; } .desk-lamp input { display: none; } .desk-lamp .mount { display: block; width: 20px; height: 6px; background: #475569; border-radius: 2px 2px 0 0; position: relative; } .desk-lamp .cord { display: block; width: 2px; height: 36px; background: #94a3b8; position: absolute; left: 9px; top: 6px; transform-origin: top center; transition: transform 0.4s cubic-bezier(0.25, 1.5, 0.5, 1); } .desk-lamp .fob { position: absolute; bottom: -10px; left: -5px; width: 12px; height: 12px; background: #64748b; border-radius: 50%; box-shadow: 0 2px 4px rgba(0,0,0,0.15); } .desk-lamp input:checked + .mount .cord { transform: translateY(8px); animation: pull-bounce 0.4s ease-out; } .desk-lamp input:checked + .mount .fob { background: #ea580c; box-shadow: 0 0 10px #ea580c; } @keyframes pull-bounce { 0% { transform: translateY(0); } 50% { transform: translateY(12px); } 100% { transform: translateY(8px); } }"
   }
 ]
