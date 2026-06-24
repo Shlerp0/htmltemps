@@ -285,5 +285,174 @@
     "html": "<div class=\"btn-orbit-wrap\"><span class=\"orbit-light\"></span><button class=\"btn-orbit\">Launch Engine</button></div>",
     "css": ".btn-orbit-wrap { position: relative; display: inline-block; padding: 2px; background: rgba(255, 255, 255, 0.05); border-radius: 14px; overflow: hidden; cursor: pointer; } .orbit-light { position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(from 0deg, transparent 60%, #6366f1 85%, #ec4899 100%); animation: orbit-spin 4s linear infinite; opacity: 0; transition: opacity 0.3s; pointer-events: none; } .btn-orbit { position: relative; z-index: 2; background: #09090b; color: #fff; padding: 22px 56px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.05); font-size: 19px; font-weight: 700; letter-spacing: 0.5px; cursor: pointer; transition: all 0.2s ease; } .btn-orbit-wrap:hover .orbit-light { opacity: 1; } .btn-orbit-wrap:hover .btn-orbit { background: #121217; color: #fff; box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2); } .btn-orbit-wrap:active { transform: scale(0.96); } @keyframes orbit-spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }",
     "js": ""
+  },
+  {
+    "id": "btn-glide",
+    "name": "Soft Glide",
+    "description": "Feather‑smooth horizontal slide hover",
+    "html": "<button class=\"btn-glide\">Continue</button>",
+    "css": ".btn-glide{padding:14px 32px;background:#1e1e1e;color:#fff;border:none;border-radius:8px;font-weight:600;cursor:pointer;transition:transform .25s ease,background .25s;} .btn-glide:hover{transform:translateX(6px);background:#2a2a2a;}"
+  },
+  {
+    "id": "btn-lift",
+    "name": "Air Lift",
+    "description": "Button floats upward with shadow bloom",
+    "html": "<button class=\"btn-lift\">Start</button>",
+    "css": ".btn-lift{padding:14px 32px;background:#0f172a;color:#fff;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:all .25s;} .btn-lift:hover{transform:translateY(-6px);box-shadow:0 12px 25px rgba(0,0,0,.35);}"
+  },
+  {
+    "id": "btn-flare",
+    "name": "Edge Flare",
+    "description": "Edges glow outward on hover",
+    "html": "<button class=\"btn-flare\">Open</button>",
+    "css": ".btn-flare{padding:14px 32px;background:#111;color:#fff;border:1px solid #333;border-radius:8px;cursor:pointer;position:relative;overflow:hidden;transition:border .25s;} .btn-flare:hover{border-color:#6366f1;} .btn-flare::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 rgba(99,102,241,0);transition:box-shadow .25s;} .btn-flare:hover::after{box-shadow:0 0 18px rgba(99,102,241,.6);}"
+  },
+  {
+    "id": "btn-slide-underline",
+    "name": "Slide Underline",
+    "description": "Animated underline sweeps in from left",
+    "html": "<button class=\"btn-slide-underline\">View</button>",
+    "css": ".btn-slide-underline{padding:12px 26px;background:none;color:#fff;border:none;font-weight:600;cursor:pointer;position:relative;} .btn-slide-underline::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:#22d3ee;transition:width .25s;} .btn-slide-underline:hover::after{width:100%;}"
+  },
+  {
+    "id": "btn-tilt",
+    "name": "Micro Tilt",
+    "description": "Subtle 3D tilt effect",
+    "html": "<button class=\"btn-tilt\">Select</button>",
+    "css": ".btn-tilt{padding:14px 32px;background:#18181b;color:#fff;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:transform .2s;} .btn-tilt:hover{transform:rotateX(6deg) rotateY(-6deg);}"
+  },
+  {
+    "id": "btn-ripple-soft",
+    "name": "Soft Ripple",
+    "description": "Gentle expanding ripple highlight",
+    "html": "<button class=\"btn-ripple-soft\">Play</button>",
+    "css": ".btn-ripple-soft{padding:14px 32px;background:#0c0c0c;color:#fff;border:none;border-radius:8px;cursor:pointer;position:relative;overflow:hidden;} .btn-ripple-soft::after{content:'';position:absolute;width:0;height:0;border-radius:50%;background:rgba(255,255,255,.15);transform:translate(-50%,-50%);top:50%;left:50%;transition:width .4s,height .4s;} .btn-ripple-soft:hover::after{width:180%;height:180%;}"
+  },
+  {
+    "id": "btn-glowline",
+    "name": "Glow Line",
+    "description": "Thin neon border animates in",
+    "html": "<button class=\"btn-glowline\">Activate</button>",
+    "css": ".btn-glowline{padding:14px 32px;background:#000;color:#fff;border:2px solid #222;border-radius:10px;cursor:pointer;transition:border .25s,box-shadow .25s;} .btn-glowline:hover{border-color:#14b8a6;box-shadow:0 0 12px #14b8a6;}"
+  },
+  {
+    "id": "btn-shift-bg",
+    "name": "Shift Fade",
+    "description": "Background shifts diagonally",
+    "html": "<button class=\"btn-shift-bg\">Next</button>",
+    "css": ".btn-shift-bg{padding:14px 32px;background:linear-gradient(135deg,#1e1e1e,#111);color:#fff;border:none;border-radius:8px;cursor:pointer;transition:background .3s;} .btn-shift-bg:hover{background:linear-gradient(135deg,#111,#1e1e1e);}"
+  },
+  {
+    "id": "btn-zoom",
+    "name": "Zoom Pop",
+    "description": "Button grows slightly with crisp pop",
+    "html": "<button class=\"btn-zoom\">Join</button>",
+    "css": ".btn-zoom{padding:14px 32px;background:#27272a;color:#fff;border:none;border-radius:10px;font-weight:600;cursor:pointer;transition:transform .2s;} .btn-zoom:hover{transform:scale(1.08);}"
+  },
+  {
+    "id": "btn-spark",
+    "name": "Spark Edge",
+    "description": "Tiny sparks flicker around border",
+    "html": "<button class=\"btn-spark\">Enable</button>",
+    "css": ".btn-spark{padding:14px 32px;background:#0f0f0f;color:#fff;border:1px solid #333;border-radius:10px;cursor:pointer;position:relative;overflow:hidden;} .btn-spark::after{content:'';position:absolute;width:6px;height:6px;background:#facc15;border-radius:50%;top:-6px;left:50%;animation:spark-move 1.2s infinite linear;} @keyframes spark-move{0%{transform:translateX(-50%) translateY(0);}100%{transform:translateX(-50%) translateY(60px);opacity:0;}}"
+  },
+  {
+    "id": "btn-swipe",
+    "name": "Swipe Shine",
+    "description": "Diagonal shine sweep",
+    "html": "<button class=\"btn-swipe\">Upload</button>",
+    "css": ".btn-swipe{padding:14px 32px;background:#1a1a1a;color:#fff;border:none;border-radius:10px;cursor:pointer;position:relative;overflow:hidden;} .btn-swipe::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.25),transparent);transition:left .4s;} .btn-swipe:hover::after{left:120%;}"
+  },
+  {
+    "id": "btn-float-border",
+    "name": "Float Border",
+    "description": "Border detaches outward on hover",
+    "html": "<button class=\"btn-float-border\">Apply</button>",
+    "css": ".btn-float-border{padding:14px 32px;background:#111;color:#fff;border:2px solid #333;border-radius:10px;cursor:pointer;transition:box-shadow .25s;} .btn-float-border:hover{box-shadow:0 0 0 3px #333;}"
+  },
+  {
+    "id": "btn-pulse-soft",
+    "name": "Soft Pulse",
+    "description": "Gentle breathing glow",
+    "html": "<button class=\"btn-pulse-soft\">Save</button>",
+    "css": ".btn-pulse-soft{padding:14px 32px;background:#0d0d0d;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:box-shadow .4s;} .btn-pulse-soft:hover{box-shadow:0 0 18px rgba(255,255,255,.2);}"
+  },
+  {
+    "id": "btn-shift-up",
+    "name": "Shift Up",
+    "description": "Button rises with shadow stretch",
+    "html": "<button class=\"btn-shift-up\">Confirm</button>",
+    "css": ".btn-shift-up{padding:14px 32px;background:#18181b;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:transform .25s,box-shadow .25s;} .btn-shift-up:hover{transform:translateY(-4px);box-shadow:0 10px 20px rgba(0,0,0,.35);}"
+  },
+  {
+    "id": "btn-underline-flash",
+    "name": "Flash Underline",
+    "description": "Underline flashes in quickly",
+    "html": "<button class=\"btn-underline-flash\">More</button>",
+    "css": ".btn-underline-flash{padding:12px 26px;background:none;color:#fff;border:none;font-weight:600;cursor:pointer;position:relative;} .btn-underline-flash::after{content:'';position:absolute;left:0;bottom:0;width:100%;height:2px;background:#f43f5e;transform:scaleX(0);transition:transform .2s;} .btn-underline-flash:hover::after{transform:scaleX(1);}"
+  },
+  {
+    "id": "btn-rotate",
+    "name": "Rotate Tap",
+    "description": "Slight rotation on hover",
+    "html": "<button class=\"btn-rotate\">Go</button>",
+    "css": ".btn-rotate{padding:14px 32px;background:#1c1c1c;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:transform .25s;} .btn-rotate:hover{transform:rotate(-3deg);}"
+  },
+  {
+    "id": "btn-halo",
+    "name": "Halo Glow",
+    "description": "Soft halo expands outward",
+    "html": "<button class=\"btn-halo\">Send</button>",
+    "css": ".btn-halo{padding:14px 32px;background:#000;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:box-shadow .3s;} .btn-halo:hover{box-shadow:0 0 25px rgba(99,102,241,.45);}"
+  },
+  {
+    "id": "btn-smooth-press",
+    "name": "Smooth Press",
+    "description": "Clean inward press animation",
+    "html": "<button class=\"btn-smooth-press\">OK</button>",
+    "css": ".btn-smooth-press{padding:14px 32px;background:#111;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:transform .2s;} .btn-smooth-press:hover{transform:scale(.95);}"
+  },
+  {
+    "id": "btn-slide-bg",
+    "name": "Slide BG",
+    "description": "Background slides in from left",
+    "html": "<button class=\"btn-slide-bg\">Install</button>",
+    "css": ".btn-slide-bg{padding:14px 32px;background:#0f0f0f;color:#fff;border:none;border-radius:10px;cursor:pointer;position:relative;overflow:hidden;} .btn-slide-bg::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:#6366f1;transition:left .3s;} .btn-slide-bg:hover::before{left:0;} .btn-slide-bg span{position:relative;z-index:2;}"
+  },
+  {
+    "id": "btn-fade",
+    "name": "Fade In",
+    "description": "Soft fade to brighter tone",
+    "html": "<button class=\"btn-fade\">Enter</button>",
+    "css": ".btn-fade{padding:14px 32px;background:#1a1a1a;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:background .25s;} .btn-fade:hover{background:#2a2a2a;}"
+  },
+  {
+    "id": "btn-border-scan",
+    "name": "Border Scan",
+    "description": "Scanning border animation",
+    "html": "<button class=\"btn-border-scan\">Watch</button>",
+    "css": ".btn-border-scan{padding:14px 32px;background:#000;color:#fff;border:2px solid #222;border-radius:10px;cursor:pointer;position:relative;overflow:hidden;} .btn-border-scan::after{content:'';position:absolute;top:0;left:0;width:0;height:2px;background:#22d3ee;animation:scan 1.4s infinite;} @keyframes scan{0%{width:0;}50%{width:100%;}100%{width:0;left:100%;}}"
+  },
+  {
+    "id": "btn-shimmer",
+    "name": "Shimmer",
+    "description": "Soft shimmer overlay",
+    "html": "<button class=\"btn-shimmer\">Preview</button>",
+    "css": ".btn-shimmer{padding:14px 32px;background:#111;color:#fff;border:none;border-radius:10px;cursor:pointer;position:relative;overflow:hidden;} .btn-shimmer::after{content:'';position:absolute;top:0;left:-150%;width:120%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.2),transparent);transition:left .6s;} .btn-shimmer:hover::after{left:150%;}"
+  },
+  {
+    "id": "btn-press-glow",
+    "name": "Press Glow",
+    "description": "Glow appears only when pressed",
+    "html": "<button class=\"btn-press-glow\">Tap</button>",
+    "css": ".btn-press-glow{padding:14px 32px;background:#0f0f0f;color:#fff;border:none;border-radius:10px;cursor:pointer;transition:box-shadow .2s;} .btn-press-glow:active{box-shadow:0 0 18px rgba(236,72,153,.5);}"
+  },
+  {
+    "id": "btn-ghost",
+    "name": "Ghost Fade",
+    "description": "Ghost outline fades in",
+    "html": "<button class=\"btn-ghost\">Ghost</button>",
+    "css": ".btn-ghost{padding:14px 32px;background:none;color:#fff;border:2px solid transparent;border-radius:10px;cursor:pointer;transition:border .25s;} .btn-ghost:hover{border-color:#fff;}"
   }
 ]
+
