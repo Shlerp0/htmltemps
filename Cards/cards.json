@@ -2,7 +2,7 @@
   {
     "id": "card-modern-minimal",
     "name": "Modern Minimalist Slate",
-    "description": "A crisp, hyper-clean contemporary card layout featuring precise padding, subtle border definition, and clear typographic contrast.",
+    "description": "Crisp, hyper-clean layout with precise padding and subtle borders.",
     "html": "<div class=\"md-card-slate\"><h2 class=\"md-card-title\">Title</h2><p class=\"md-card-desc\">Description text goes here. This is a clean and simple card layout suitable for standard dashboard interfaces.</p></div>",
     "css": ".md-card-slate{background:#ffffff;border:1px solid #f1f5f9;border-radius:12px;padding:24px;box-shadow:0 1px 2px rgba(0,0,0,0.02),0 4px 16px rgba(0,0,0,0.02);max-width:320px;font-family:sans-serif}.md-card-title{font-size:16px;font-weight:600;color:#0f172a;margin:0 0 8px 0;letter-spacing:-0.01em}.md-card-desc{font-size:14px;color:#475569;line-height:1.6;margin:0}",
     "js": ""
@@ -10,7 +10,7 @@
   {
     "id": "card-modern-dark",
     "name": "Modern Zinc Dark",
-    "description": "A sleek, low-profile dark card implementation utilizing neutral zinc tones and structural layout weights.",
+    "description": "Sleek, low-profile dark card utilizing neutral zinc tones.",
     "html": "<div class=\"md-card-dark\"><h2 class=\"md-card-title\">Title</h2><p class=\"md-card-desc\">Description text goes here. This is a clean and simple card layout suitable for standard dashboard interfaces.</p></div>",
     "css": ".md-card-dark{background:#09090b;border:1px solid #27272a;border-radius:10px;padding:20px;max-width:320px;font-family:sans-serif}.md-card-title{font-size:16px;font-weight:600;color:#fafafa;margin:0 0 6px 0;letter-spacing:-0.01em}.md-card-desc{font-size:13px;color:#a1a1aa;line-height:1.5;margin:0}",
     "js": ""
@@ -18,7 +18,7 @@
   {
     "id": "card-modern-subtle",
     "name": "Modern Borderless Floating",
-    "description": "A fluid container structure discarding solid borders completely in favor of soft, elegant background elevations.",
+    "description": "Fluid container structure with soft, elegant background elevation.",
     "html": "<div class=\"md-card-float\"><h2 class=\"md-card-title\">Title</h2><p class=\"md-card-desc\">Description text goes here. This is a clean and simple card layout suitable for standard dashboard interfaces.</p></div>",
     "css": ".md-card-float{background:#ffffff;border-radius:16px;padding:24px;box-shadow:0 10px 25px -5px rgba(0,0,0,0.05),0 8px 10px -6px rgba(0,0,0,0.03);max-width:320px;font-family:sans-serif}.md-card-title{font-size:18px;font-weight:600;color:#18181b;margin:0 0 8px 0;letter-spacing:-0.02em}.md-card-desc{font-size:14px;color:#71717a;line-height:1.55;margin:0}",
     "js": ""
@@ -26,7 +26,7 @@
   {
     "id": "card-modern-tint",
     "name": "Modern Tint Panel",
-    "description": "A soft, muted canvas card option employing subtle background shading to segment layout grids perfectly.",
+    "description": "Soft canvas layout employing subtle background shading.",
     "html": "<div class=\"md-card-tint\"><h2 class=\"md-card-title\">Title</h2><p class=\"md-card-desc\">Description text goes here. This is a clean and simple card layout suitable for standard dashboard interfaces.</p></div>",
     "css": ".md-card-tint{background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:18px;max-width:320px;font-family:sans-serif}.md-card-title{font-size:15px;font-weight:600;color:#0f172a;margin:0 0 6px 0}.md-card-desc{font-size:13px;color:#64748b;line-height:1.5;margin:0}",
     "js": ""
